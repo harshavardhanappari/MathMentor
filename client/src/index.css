@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Keep long KaTeX display equations scrollable horizontally instead of overflowing cards. */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+  margin: 0.5rem 0;
+}
+
+.math-prose p {
+  margin-bottom: 0.65rem;
+  line-height: 1.65;
+}
+
+.math-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.math-prose ul,
+.math-prose ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+
+.math-prose ul {
+  list-style-type: disc;
+}
+
+.math-prose ol {
+  list-style-type: decimal;
+}
+
+.math-prose h1,
+.math-prose h2,
+.math-prose h3 {
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.math-prose code {
+  @apply rounded bg-slate-200/70 px-1.5 py-0.5 text-sm dark:bg-slate-800;
+}
